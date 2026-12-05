@@ -1,0 +1,12 @@
+{
+  "name": "StatusSim — Private Fame Simulator",
+  "short_name": "StatusSim",
+  "description": "A personal K-pop social timeline simulator.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8fb",
+  "theme_color": "#fff8fb",
+  "orientation": "portrait",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8fb">
+  <meta name="description" content="A personal K-pop fame and social timeline simulator.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>StatusSim</title>
+</head>
+<body>
+  <section id="lock-screen" class="lock-screen">
+    <div class="lock-card">
+      <div class="brand-mark">S</div>
+      <p class="eyebrow">YOUR PRIVATE TIMELINE</p>
+      <h1 id="lock-title">Welcome to Status</h1>
+      <p id="lock-copy">Create a password to lock and encrypt this browser's game save.</p>
+      <form id="lock-form">
+        <label id="password-label" for="password-input">Create password</label>
+        <input id="password-input" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters">
+        <label id="confirm-label" for="confirm-input">Confirm password</label>
+        <input id="confirm-input" type="password" autocomplete="new-password" minlength="8" placeholder="Type it again">
+        <button class="primary-button full" id="unlock-button" type="submit">Create private save</button>
+      </form>
+      <p id="lock-error" class="error-text" role="alert"></p>
+      <button id="reset-lock" class="text-button hidden" type="button">Forgot password? Erase this browser save</button>
+      <p class="tiny-note">Your password is never sent to a server. If you forget it, the encrypted save can’t be recovered.</p>
+    </div>
+  </section>
+
+  <div id="app-shell" class="app-shell hidden">
+    <header class="topbar">
+      <div class="top-brand"><span class="brand-mark small">S</span><div><strong>STATUS</strong><small id="world-label">K-pop Debut Era</small></div></div>
+      <div class="day-pill"><span id="day-label">DAY 1</span><span class="divider">·</span><span id="clock-label">09:00</span></div>
+      <button class="icon-button" data-action="settings" aria-label="Settings">⚙</button>
+    </header>
+    <main id="view" class="view" tabindex="-1"></main>
+    <nav class="tabbar" aria-label="Main navigation">
+      <button data-tab="feed" class="tab active"><span>⌂</span><small>Feed</small></button>
+      <button data-tab="activities" class="tab"><span>✦</span><small>Activities</small></button>
+      <button data-tab="messages" class="tab"><span>◉</span><small>Messages</small></button>
+      <button data-tab="notifications" class="tab"><span>♡</span><small>Alerts</small></button>
+      <button data-tab="profile" class="tab"><span>◎</span><small>Profile</small></button>
+    </nav>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
